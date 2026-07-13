@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Personal Website",
+  "description": "A stylish and interactive neo-brutalist personal website featuring a custom badminton statistics hub and a retro Steam gaming dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
